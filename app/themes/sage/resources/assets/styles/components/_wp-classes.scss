@@ -1,0 +1,26 @@
+// Btn
+.show-more-btn {
+  font-weight: 500;
+  font-size: 20px;
+  color: var(--color-text-on-light);
+  width: fit-content;
+  transition: $ease-in-out35;
+
+  svg {
+    transition: $ease-in-out35;
+  }
+
+  &:hover {
+    color: $hover;
+    transition: $ease-in-out35;
+
+    svg {
+      transform: translateY(-2px);
+      transition: $ease-in-out35;
+
+      use {
+        fill: $hover;
+      }
+    }
+  }
+}

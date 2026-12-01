@@ -1,0 +1,156 @@
+.collaborations-page {
+  @include paddingtop120;
+
+  &__header {
+    @include container;
+  }
+
+  &__heading {
+    @include title;
+
+    margin-left: auto;
+  }
+
+  &__main {
+    @include container;
+
+    margin-top: 80px;
+
+    &-item {
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: flex-start;
+      width: 100%;
+
+      &:not(:first-child) {
+        @include margin-top120;
+      }
+
+      &.item {
+        display: none;
+        transition: $ease-in-out35;
+      }
+
+      &.show {
+        display: flex;
+        transition: $ease-in-out35;
+      }
+
+      &-header {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 20px;
+        margin-bottom: 40px;
+      }
+
+      &-info {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        gap: 12px;
+        max-width: 50%;
+        width: 100%;
+      }
+
+      &-textarea {
+        max-width: 50%;
+        width: 100%;
+        font-weight: 400;
+        font-size: 20px;
+        line-height: 140%;
+        color: var(--color-text-on-light);
+      }
+
+      &-title {
+        font-family: $Heading;
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 160%;
+        text-transform: uppercase;
+        color: var(--color-text-on-light);
+      }
+
+      &-subtitle {
+        font-weight: 400;
+        font-size: 14px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--color-text-muted-on-light);
+      }
+
+      &-gallery {
+        width: 100%;
+        padding-bottom: 40px;
+
+        &_el {
+          width: 100%;
+          height: 280px;
+
+          &-image {
+            width: 100%;
+            height: 100%;
+            cursor: zoom-in;
+            object-fit: cover;
+          }
+        }
+
+        &_elx4 {
+          height: 420px;
+        }
+
+        &_elx3 {
+          height: 380px;
+        }
+
+        &_el-photo {
+          width: calc((100% - 10px) / 2);
+        }
+      }
+
+      &-gallery-photo {
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-start;
+        align-items: flex-start;
+        flex-wrap: wrap;
+        width: 100%;
+        gap: 10px;
+      }
+    }
+
+    &-bottom {
+      @include container;
+
+      display: flex;
+      flex-direction: row;
+      justify-content: flex-end;
+    }
+
+    &-button {
+      margin-top: 80px;
+      margin-left: auto;
+    }
+
+    .swiper-scrollbar {
+      display: none;
+    }
+
+    .swiper-pagination-progressbar {
+      top: auto;
+      bottom: 3px;
+      //left: calc(50% - (360px / 2));
+      //max-width: 360px;
+      left: 0;
+      max-width: 100%;
+      background: var(--color-line-subtle);
+    }
+
+    .swiper-pagination-progressbar .swiper-pagination-progressbar-fill {
+      background: var(--color-accent-graphic);
+      border-radius: 10px;
+    }
+  }
+}

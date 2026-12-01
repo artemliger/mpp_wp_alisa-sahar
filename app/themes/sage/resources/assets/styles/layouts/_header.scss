@@ -1,0 +1,174 @@
+.banner {
+  position: fixed;
+  top: 0 !important;
+  width: 100%;
+  min-height: 104px;
+  padding: 28px 0;
+  backdrop-filter: blur(20px);
+  background: var(--color-bg-nav);
+  transition: $ease-in-out25;
+  z-index: 999;
+
+  &.scrolled {
+    transition: $ease-in-out25;
+    z-index: 999;
+  }
+
+  &__header {
+    @include container;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1310px;
+
+    &-logo {
+      font-family: $Heading;
+      font-weight: 700;
+      font-size: 18px;
+      text-transform: uppercase;
+      color: var(--color-text-on-dark);
+      transition: $ease-in-out35;
+
+      &:hover {
+        color: $hover;
+        transition: $ease-in-out35;
+      }
+    }
+
+    &-navigation {
+      &-list {
+        display: inline-flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        gap: 30px;
+
+        @media (max-width: 1220px) {
+          gap: 20px;
+        }
+
+        li.current-menu-parent {
+          color: $hover !important;
+        }
+
+        li.current-menu-item,
+        li.current-menu-parent,
+        li.current-page-ancestor,
+        li.current-post-parent {
+          a {
+            color: $hover !important;
+          }
+        }
+
+        li.menu-item {
+          display: flex;
+          flex-direction: row;
+          justify-content: flex-start;
+          align-items: center;
+
+          a {
+            font-weight: 400;
+            font-size: 16px;
+            color: var(--color-text-on-dark);
+            white-space: nowrap;
+            text-decoration: none !important;
+            transition: $ease-in-out35;
+
+            &:hover {
+              color: $hover;
+              transition: $ease-in-out35;
+              text-decoration: underline;
+            }
+          }
+
+          &.menu-item-has-children {
+            position: relative;
+            flex-direction: column !important;
+            justify-content: center;
+            align-items: flex-start;
+            padding-right: 16px;
+
+            &::after {
+              position: absolute;
+              content: url("../images/svg/arr_down.svg");
+              top: 7px;
+              right: 0;
+              width: 8px;
+              height: 4px;
+              display: flex;
+              align-items: center;
+            }
+
+            ul.sub-menu {
+              position: absolute;
+              top: 100%;
+              left: 0;
+              display: none;
+              flex-direction: column !important;
+              justify-content: flex-start;
+              align-items: flex-start;
+              background: var(--color-bg-nav);
+              padding: 10px 15px;
+              width: 250px;
+              height: auto;
+              gap: 6px;
+              z-index: 99;
+
+              &:lang(ar) {
+                left: auto;
+                right: 0;
+              }
+
+              li.menu-item {
+                display: flex;
+                flex-direction: row;
+                align-items: flex-start;
+                min-height: 18px;
+                width: 100%;
+                margin-right: 0;
+
+                a {
+                  width: 100%;
+                  font-weight: 400;
+                  font-size: 16px;
+                  color: var(--color-text-on-dark);
+                  text-align: left;
+                  text-transform: none;
+                  white-space: normal;
+
+                  &:lang(ar) {
+                    text-align: right;
+                  }
+                }
+
+                &:hover {
+                  a {
+                    color: $hover !important;
+                  }
+                }
+              }
+            }
+
+            &:hover {
+              ul.sub-menu {
+                display: flex;
+                height: auto;
+              }
+            }
+          }
+        }
+      }
+
+      &-button {
+        display: none;
+      }
+    }
+  }
+}
+
+.navi {
+  display: none;
+}

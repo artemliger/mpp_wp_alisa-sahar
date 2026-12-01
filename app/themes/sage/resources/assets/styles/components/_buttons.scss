@@ -1,0 +1,61 @@
+.button-link {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  max-width: fit-content;
+  width: 100%;
+  white-space: nowrap;
+  border: 1px solid var(--color-line-on-dark);
+  padding: 12px 22px;
+  font-weight: 500;
+  font-size: 16px;
+  color: var(--color-text-on-dark);
+  background: var(--color-bg-nav);
+  transition: $ease-in-out35;
+
+  svg {
+    transition: $ease-in-out35;
+  }
+
+  &:hover {
+    background: $hover;
+    transition: $ease-in-out35;
+
+    svg {
+      transform: translateY(-2px);
+      transition: $ease-in-out35;
+
+      use {
+        //fill: $hover;
+      }
+    }
+  }
+}
+
+.service-single-page__main-info-button {
+  max-width: fit-content;
+  margin-top: 30px;
+}
+
+//Product btn
+.product-page__button {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  background: var(--color-bg-action);
+  border: 1px solid var(--color-bg-action);
+  padding: 15px;
+  width: 100%;
+  height: 57px;
+  font-weight: 500;
+  font-size: 20px;
+  color: var(--color-text-on-dark);
+  transition: $ease-in-out35;
+
+  &:hover {
+    background: $hover;
+    transition: $ease-in-out35;
+  }
+}

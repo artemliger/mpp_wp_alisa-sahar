@@ -1,0 +1,61 @@
+:root {
+  --fractal-noise: #000;
+  --moving-gradient: #000;
+  --gold-500: #9e7748;
+  --neutral-0: #fff;
+  --neutral-100: #f0efec;
+  --neutral-300: #d7d7d5;
+  --neutral-900: #121212;
+  --neutral-950: #020202;
+  --neutral-1000: #000;
+  --white-80: rgba(255, 255, 255, 0.8);
+  --color-bg-light: var(--neutral-100);
+  --color-bg-dark: var(--neutral-1000);
+  --color-text-on-light: var(--neutral-900);
+  --color-text-on-dark: var(--neutral-0);
+  --color-text-on-dark-soft: var(--white-80);
+  --color-accent-on-light: var(--gold-500);
+  --color-accent-on-dark: var(--gold-500);
+  --color-accent-graphic: var(--gold-500);
+  --color-line-on-light: var(--neutral-900);
+  --color-line-on-dark: var(--neutral-0);
+  --color-line-subtle: var(--neutral-300);
+  --color-icon-on-light: var(--neutral-900);
+  --color-icon-on-dark: var(--neutral-0);
+  --color-bg-nav: var(--neutral-950);
+  --neutral-900-60: rgba(18, 18, 18, 0.6);
+  --color-text-muted-on-light: var(--neutral-900-60);
+  --color-bg-action: var(--neutral-900);
+  --color-text-on-accent: var(--neutral-100);
+  --white: var(--color-text-on-accent);
+  --black: #000;
+  --bg: var(--fractal-noise);
+  --bg2: var(--color-accent-graphic);
+  --bg-light: var(--neutral-100);
+  --hover: var(--color-accent-on-dark);
+  --hover2: var(--color-text-on-dark-soft);
+  --main: var(--color-accent-graphic);
+}
+
+$Heading: "Inter", sans-serif;
+$Common: "Outfit", sans-serif;
+$NotoSans: "Outfit", sans-serif;
+$Roboto: "Outfit", sans-serif;
+
+$linear25: 0.25s linear;
+$linear5: 0.5s linear;
+$ease-in-out25: 0.25s ease-in-out;
+$ease-in-out35: 0.35s ease-in-out;
+$ease-in-out50: 0.5s ease-in-out;
+
+$main: var(--main);
+$bg: var(--bg);
+$bg2: var(--bg2);
+$bg-light: var(--bg-light);
+$text: var(--color-text-on-light);
+$title: var(--color-text-on-light);
+$black: var(--black);
+$white: var(--white);
+
+$hover: var(--hover);
+$hover2: var(--hover2);

@@ -1,0 +1,143 @@
+.post-page {
+  @include container;
+  @include paddingtop120;
+
+  &__heading {
+    @include title;
+
+    margin-left: auto;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 40px;
+    row-gap: 60px;
+    margin-top: 80px;
+
+    &-item {
+      width: calc((100% - 80px) / 3);
+      transition: $ease-in-out50;
+
+      &-link {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        gap: 15px;
+        width: 100%;
+        height: 100%;
+      }
+
+      &-image {
+        width: 100%;
+        height: auto;
+
+        &-img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          object-position: center;
+        }
+      }
+
+      &-content {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        width: 100%;
+        gap: 20px;
+      }
+
+      &-date {
+        font-weight: 400;
+        font-size: 14px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--color-text-muted-on-light);
+      }
+
+      &-title {
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 160%;
+        text-transform: uppercase;
+        color: var(--color-text-on-light);
+      }
+
+      &-desc {
+        height: 137px;
+        -webkit-line-clamp: 4;
+        display: none;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        font-weight: 400;
+        font-size: 20px;
+        line-height: 140%;
+        color: var(--color-text-on-light);
+      }
+
+      &-more {
+        display: none;
+        font-weight: 500;
+        font-size: 20px;
+        color: var(--color-text-on-light);
+
+        svg {
+          transition: $ease-in-out35;
+        }
+      }
+
+      &:first-child {
+        width: 100%;
+
+        .post-page__list-item-link {
+          flex-direction: row;
+          gap: 40px;
+        }
+
+        .post-page__list-item-image {
+          height: 340px;
+        }
+
+        .post-page__list-item-content {
+          min-height: 340px;
+        }
+
+        .post-page__list-item-desc {
+          display: block !important;
+          display: -webkit-box !important;
+        }
+
+        .post-page__list-item-more {
+          display: flex;
+          margin-top: auto;
+        }
+      }
+
+      &:hover {
+        transition: $ease-in-out50;
+        transform: scale(1.03);
+
+        .post-page__list-item-title,
+        .post-page__list-item-more {
+          color: $hover;
+          transition: $ease-in-out50;
+
+          svg {
+            transform: translateY(-2px);
+            transition: $ease-in-out35;
+
+            use {
+              fill: $hover;
+            }
+          }
+        }
+      }
+    }
+  }
+}

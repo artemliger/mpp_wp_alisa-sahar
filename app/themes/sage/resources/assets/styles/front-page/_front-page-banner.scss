@@ -1,0 +1,92 @@
+.front-page__banner {
+  position: relative;
+  width: 100%;
+  height: 750px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+
+  &::before {
+    position: absolute;
+    content: "";
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 2;
+  }
+
+  &::after {
+    position: absolute;
+    content: "";
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.8) -1.47%, rgba(0, 0, 0, 0) 39.32%);
+    z-index: 3;
+  }
+
+  &-content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px;
+    max-width: 450px;
+    width: 100%;
+    padding: 30px;
+    backdrop-filter: blur(20px);
+    background: var(--color-accent-graphic);
+    z-index: 5;
+
+    &::after {
+      position: absolute;
+      content: "";
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(226.31deg, rgba(0, 0, 0, 0.2) 41.33%, rgba(255, 255, 255, 0) 106.9%);
+      z-index: 6;
+    }
+  }
+
+  &-textarea {
+    position: relative;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 180%;
+    text-align: center;
+    text-transform: uppercase;
+    color: var(--color-text-on-accent);
+    z-index: 7;
+  }
+
+  &-title {
+    position: relative;
+    font-family: $Heading;
+    font-weight: 500;
+    font-size: 54px;
+    line-height: 100%;
+    letter-spacing: 0.06em;
+    text-align: center;
+    text-transform: uppercase;
+    color: var(--color-text-on-dark);
+    z-index: 7;
+  }
+
+  &-tag {
+    position: relative;
+    font-weight: 500;
+    font-size: 18px;
+    letter-spacing: 0.2em;
+    text-align: center;
+    color: var(--color-text-on-light);
+    margin-top: -10px;
+    z-index: 7;
+  }
+}

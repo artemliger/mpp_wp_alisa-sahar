@@ -1,0 +1,60 @@
+/**
+ * Import npm dependencies
+ *
+ * Prefix your imports with `~` to grab from node_modules/
+ * @see https://github.com/webpack-contrib/sass-loader#imports
+ */
+// @import "~some-node-module";
+@import "~reset-css";
+@import "~owl.carousel/dist/assets/owl.carousel.min.css";
+@import "~magnific-popup/dist/magnific-popup.css";
+@import "~aos/dist/aos.css";
+
+/** Import theme styles */
+@import "common/variables";
+@import "common/global";
+@import "common/fonts";
+@import "components/mixins";
+@import "components/buttons";
+@import "components/comments";
+@import "components/forms";
+@import "components/wp-classes";
+@import "layouts/header";
+@import "layouts/sidebar";
+@import "layouts/breadcrumbs";
+@import "layouts/footer";
+@import "layouts/pages";
+@import "layouts/post-page";
+@import "layouts/posts";
+@import "layouts/form-block";
+@import "layouts/404";
+@import "layouts/tinymce";
+
+/**    template-Front-page    */
+@import "front-page/front-page-banner";
+@import "front-page/front-page-about";
+@import "front-page/front-page-gallery";
+@import "front-page/front-page-faq";
+
+/**    Template's    */
+@import "templates/template-travels";
+@import "templates/template-gallery";
+@import "templates/template-gallery-single";
+@import "templates/template-press";
+@import "templates/template-collaborations";
+@import "templates/template-fabrika";
+@import "templates/template-contact";
+@import "templates/template-form";
+
+/**    woocommerce    */
+@import "woocommerce/archive-product";
+@import "woocommerce/product-page";
+@import "woocommerce/related-products";
+
+/** adaptive 559 */
+
+/** adaptive 768 */
+
+/** adaptive 989 */
+
+/** adaptive 1220 */

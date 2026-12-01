@@ -1,0 +1,30 @@
+.inner-page {
+  @include container;
+
+  padding-top: 35px;
+  //margin-bottom: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 20px;
+
+  @media (max-width: 559px) {
+    padding-top: 24px;
+    font-size: 16px;
+  }
+
+  .page-header {
+    margin-top: 20px;
+  }
+
+  h1 {
+    @include title;
+
+    margin-bottom: 30px;
+
+    @media (max-width: 559px) {
+      margin-bottom: 20px;
+    }
+  }
+}

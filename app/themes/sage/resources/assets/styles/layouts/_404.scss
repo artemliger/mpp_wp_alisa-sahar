@@ -1,0 +1,60 @@
+.not-found-page {
+  width: 100%;
+  padding-top: 129px;
+
+  @media (max-width: 559px) {
+    padding-top: 99px;
+  }
+
+  &__main {
+    @include container;
+
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    min-height: 45vh;
+    z-index: 3;
+
+    @media (max-width: 559px) {
+      min-height: 30vh;
+      gap: 30px;
+    }
+  }
+
+  &__code {
+    @include title;
+
+    font-family: $Heading;
+    text-transform: uppercase;
+    text-align: center;
+    max-width: 760px;
+    width: 100%;
+    color: $main;
+
+    @media (max-width: 989px) {
+      font-size: 28px;
+    }
+
+    @media (max-width: 768px) {
+      font-size: 26px;
+    }
+
+    @media (max-width: 559px) {
+      font-size: 24px;
+    }
+  }
+
+  &__warning {
+    text-align: center;
+    max-width: 760px;
+    width: 100%;
+    line-height: 120%;
+
+    @media (max-width: 559px) {
+      font-size: 16px;
+    }
+  }
+}

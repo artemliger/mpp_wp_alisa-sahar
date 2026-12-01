@@ -1,0 +1,492 @@
+.footer {
+  width: 100%;
+
+  &__main {
+    @include container;
+    @include padding120;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+
+    &-info {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: flex-start;
+      gap: 37px;
+    }
+
+    &-logo {
+      font-family: $Heading;
+      font-weight: 700;
+      font-size: 32px;
+      text-transform: uppercase;
+      color: var(--color-text-on-light);
+      transition: $ease-in-out35;
+
+      &:hover {
+        color: $hover;
+        transition: $ease-in-out35;
+      }
+    }
+
+    &-social {
+      display: flex;
+      flex-direction: row;
+      justify-content: flex-start;
+      align-items: flex-start;
+      gap: 30px;
+
+      &-el {
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-start;
+        align-items: center;
+        font-weight: 500;
+        font-size: 16px;
+        text-transform: uppercase;
+        color: var(--color-text-on-light);
+        gap: 5px;
+        transition: $ease-in-out35;
+
+        svg {
+          transition: $ease-in-out35;
+        }
+
+        &:hover {
+          color: $hover;
+          transition: $ease-in-out35;
+
+          svg {
+            transform: translateY(-2px);
+            transition: $ease-in-out35;
+
+            use {
+              fill: $hover;
+            }
+          }
+        }
+      }
+    }
+
+    &-navigation {
+      display: flex;
+      flex-direction: row;
+      justify-content: flex-end;
+      max-width: 360px;
+      width: 100%;
+
+      &_list {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        flex-wrap: wrap;
+        gap: 20px;
+        column-gap: 60px;
+        max-height: 100px;
+        width: 100%;
+
+        li.current-menu-parent a,
+        li.current-menu-item a {
+          color: $hover !important;
+        }
+
+        li.menu-item {
+          line-height: 100%;
+
+          a {
+            font-weight: 400;
+            font-size: 16px;
+            color: var(--color-text-on-light);
+            transition: $ease-in-out35;
+
+            &:hover {
+              color: $hover;
+              transition: $ease-in-out35;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  &__bottom {
+    @include container;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+
+    &-copyright {
+      font-weight: 400;
+      font-size: 14px;
+      color: var(--color-text-on-light);
+    }
+
+    &-privacy {
+      display: flex;
+      flex-direction: row;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 30px;
+    }
+
+    &-link {
+      font-weight: 400;
+      font-size: 14px;
+      color: var(--color-text-on-light);
+      transition: $ease-in-out35;
+
+      &:hover {
+        color: $hover;
+        transition: $ease-in-out35;
+      }
+    }
+  }
+
+  hr {
+    width: 100%;
+    border: 0.5px solid var(--color-line-subtle);
+    margin: 0 !important;
+  }
+}
+
+.modal__wrapper {
+  position: fixed;
+  z-index: 1000000;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.88);
+  top: 0;
+  left: 0;
+  display: none;
+
+  .modal__block {
+    margin: 150px auto 0;
+    max-width: 650px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-end;
+    background: $main;
+    border-radius: 10px;
+
+    .wpcf7 {
+      max-width: 100%;
+      width: 100%;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: center;
+
+      .wpcf7-form__block {
+        position: relative;
+        max-width: 100%;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: center;
+        padding: 40px;
+        background: $hover2;
+        border-radius: 10px;
+        z-index: 3;
+
+        .wpcf7-response-output {
+          max-width: 100%;
+          width: 100%;
+          text-align: center;
+          margin: 15px 0 0 0;
+          padding: 10px;
+          border: none;
+          color: $white !important;
+          font-size: 12px !important;
+          //background: $dark-green;
+          border-radius: 10px;
+          //border-color: $dark-green !important;
+        }
+
+        br {
+          display: none;
+        }
+
+        span.wpcf7-form-control-wrap {
+          position: relative;
+          max-width: 100%;
+          width: 100%;
+          display: flex;
+          flex-direction: column;
+          justify-content: flex-start;
+          align-items: flex-start;
+
+          &:last-child {
+            margin-bottom: 0;
+          }
+
+          textarea.wpcf7-form-control {
+            height: 167px !important;
+          }
+
+          select.wpcf7-form-control {
+            cursor: pointer;
+          }
+
+          input.wpcf7-form-control,
+          textarea.wpcf7-form-control,
+          select.wpcf7-form-control {
+            max-width: 100%;
+            width: 100%;
+            outline: none;
+            appearance: none;
+            border: none;
+            background: #00666c;
+            border-radius: 8px;
+            padding: 14px 16px 16px 16px;
+            box-sizing: border-box;
+            min-height: 53px;
+            font-weight: 400;
+            font-size: 17px;
+            line-height: 132%;
+            color: $white;
+            margin-top: 0;
+
+            &::placeholder {
+              font-weight: 400;
+              font-size: 16px;
+              color: #5ebdbf;
+            }
+
+            &:focus {
+              border: 1px solid $white;
+            }
+
+            option[disabled="disabled"] {
+              color: rgba($bg, 0.9);
+            }
+
+            option {
+              color: $bg;
+            }
+          }
+
+          .wpcf7-not-valid-tip {
+            font-size: 9px;
+            margin-top: -2px;
+            color: $hover;
+          }
+
+          .wpcf7-not-valid {
+            //border-bottom: 2px solid $dark-green !important;
+          }
+        }
+
+        input[type="submit"] {
+          max-width: fit-content;
+          width: 100%;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          appearance: none;
+          outline: none;
+          border: none;
+          cursor: pointer;
+          //background: $red;
+          border-radius: 8px;
+          padding: 14px 26px 16px 26px;
+          font-weight: 700;
+          font-size: 17px;
+          line-height: 132%;
+          color: #fff;
+          margin: 0;
+          position: relative;
+          transition: $ease-in-out50;
+          z-index: 1;
+
+          &:hover {
+            //background: $dark-green;
+            transition: $ease-in-out50;
+          }
+        }
+
+        &-title {
+          font-weight: 700;
+          font-size: 30px;
+          line-height: 128%;
+          color: $white;
+          width: 100%;
+          text-align: start;
+          margin-bottom: 20px;
+        }
+
+        &-subtitle {
+          position: relative;
+          font-weight: 400;
+          font-size: 17px;
+          line-height: 132%;
+          color: $white;
+          text-align: start;
+          width: 100%;
+        }
+
+        &-wrapper {
+          position: relative;
+          display: flex;
+          flex-direction: row;
+          justify-content: flex-start;
+          align-items: flex-start;
+          flex-wrap: wrap;
+          max-width: 100%;
+          width: 100%;
+          gap: 20px;
+          margin-top: 20px;
+
+          &-info {
+            display: flex;
+            flex-direction: row;
+            justify-content: flex-start;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            width: 100%;
+            max-width: 100%;
+            gap: 10px;
+
+            span.user-menu-01,
+            span.menu-doc-01 {
+              position: relative;
+            }
+          }
+
+          &-textarea {
+            width: 100%;
+            max-width: 100%;
+          }
+        }
+      }
+
+      .wpcf7-form__footer {
+        max-width: 100%;
+        width: 100%;
+        margin-top: 20px;
+
+        .wpcf7-submit-wrapper {
+          position: relative;
+        }
+
+        .ajax-loader {
+          position: absolute;
+          bottom: -25px;
+          left: 50%;
+          transform: translateX(-50%);
+          margin: 0;
+        }
+
+        span.your-checkbox {
+          max-width: 100%;
+
+          .wpcf7-not-valid-tip {
+            font-size: 9px;
+            margin-top: -2px;
+            color: $hover;
+          }
+
+          .wpcf7-not-valid {
+            border-bottom: 2px solid $hover !important;
+          }
+        }
+
+        .wpcf7-form-wrapper-checkbox {
+          position: relative;
+          display: flex;
+          flex-direction: row;
+          justify-content: flex-start;
+          align-items: flex-start;
+          width: 100%;
+          max-width: 100%;
+          margin-bottom: 16px;
+
+          label {
+            position: relative;
+            display: flex;
+            flex-direction: row;
+            justify-content: flex-start;
+            align-items: center;
+            max-width: none;
+            width: auto;
+            font-style: normal;
+            font-weight: 400;
+            font-size: 15px;
+            color: $title;
+            cursor: pointer;
+            padding-left: 25px;
+
+            .wpcf7-form-control-wrap {
+              margin: 0 !important;
+
+              span.wpcf7-list-item {
+                margin: 0 !important;
+
+                input[type="checkbox"] {
+                  display: none;
+                }
+              }
+            }
+
+            &::before,
+            &::after {
+              position: absolute;
+              content: "";
+              display: flex;
+            }
+
+            &::before {
+              height: 15px;
+              width: 15px;
+              left: 0;
+              top: 0;
+              background: $main;
+              border-radius: 3px;
+            }
+
+            &::after {
+              height: 5px;
+              width: 10px;
+              border-left: 2px solid;
+              border-bottom: 2px solid;
+              transform: rotate(-45deg);
+              left: 2px;
+              top: 2.5px;
+              opacity: 0;
+              transition: 0.25s;
+              color: $white;
+            }
+
+            &.checked::after {
+              opacity: 1;
+            }
+          }
+
+          a {
+            font-style: normal;
+            font-weight: 400;
+            font-size: 15px;
+            color: $main;
+            z-index: 99;
+
+            &:hover {
+              color: $hover;
+            }
+          }
+        }
+      }
+    }
+  }
+}

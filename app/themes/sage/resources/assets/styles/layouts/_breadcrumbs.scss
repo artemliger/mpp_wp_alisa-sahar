@@ -1,0 +1,50 @@
+.breadcrumbs {
+  color: $main;
+  margin-top: 0;
+  margin-bottom: 0;
+
+  span {
+    span {
+      a {
+        position: relative;
+        font-weight: 400;
+        font-size: 14px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--color-text-muted-on-light);
+        padding-right: 2px;
+        transition: $ease-in-out50;
+
+        &:hover {
+          color: $hover;
+          transition: $ease-in-out50;
+        }
+      }
+    }
+
+    .breadcrumb_last {
+      font-weight: 400;
+      font-size: 14px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--color-text-on-light);
+      padding-left: 2px;
+    }
+  }
+}
+
+@media (min-width: 1px) and (max-width: 559px) {
+  .breadcrumbs {
+    span {
+      span {
+        a {
+          font-size: 14px;
+        }
+
+        .breadcrumb_last {
+          font-size: 14px;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+.form-page {
+  @include paddingtop120;
+
+  border-bottom: 1px solid var(--color-line-on-light);
+  padding-bottom: 120px;
+
+  &__header {
+    @include container;
+  }
+
+  &__heading {
+    @include title;
+
+    margin-left: auto;
+  }
+
+  &__main {
+    @include container;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 60px;
+    margin-top: 80px;
+
+    &-sidebar {
+      max-width: 340px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: flex-start;
+      gap: 32px;
+
+      &-title {
+        @include titleh3;
+      }
+
+      &-text {
+        font-weight: 400;
+        font-size: 20px;
+        line-height: 140%;
+        color: var(--color-text-on-light);
+      }
+    }
+
+    &-content {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: flex-start;
+      gap: 32px;
+      width: calc(100% - 400px);
+
+      &-title {
+        @include titleh3;
+      }
+    }
+  }
+}
